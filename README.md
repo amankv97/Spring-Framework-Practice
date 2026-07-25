@@ -23,4 +23,4 @@ This repository covers foundational backend concepts, moving from basic setup to
 ## 👤 Author
 **Aman Kumar Vishwakarma**  
 - **GitHub:** [@amankv97](https://github.com/amankv97)
-- **LinkedIn:** [Aman Kumar Vishwakarma](https://linkedin.com/in/aman-vishwakarma)
+- **LinkedIn:** [Aman Kumar Vishwakarma](https://linkedin.com/in/aman--vishwakarma)
